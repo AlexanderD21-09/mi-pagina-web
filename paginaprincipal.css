@@ -1,0 +1,105 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d6ccc2; /* Color arena de fondo */
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #4a5d45; /* Verde oscuro */
+    padding: 15px 0;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* Logo a la izq, botón a la der */
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Botón arriba a la derecha */
+.btn-nav {
+    background-color: #3e4d39; /* Un tono más oscuro para contraste */
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.btn-nav:hover {
+    background-color: #2e3b2b;
+}
+
+/* CONTENIDO */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.titulo-lanzamiento {
+    margin-top: 30px;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+/* COUNTDOWN */
+.countdown-container {
+    margin-top: 30px;
+    border: 1px solid #999;
+    padding: 15px 40px;
+    border-radius: 50px;
+}
+
+.countdown-box {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.number { font-size: 2rem; font-weight: bold; margin-left: 10px; }
+.unit { font-size: 0.7rem; color: #777; margin-right: 10px; }
+
+/* Colores del contador */
+.orange { color: #d38b47; }
+.blue { color: #5a8ab1; }
+.green { color: #7a9c6f; }
+.red { color: #b15a5a; }

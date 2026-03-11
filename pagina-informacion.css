@@ -1,0 +1,123 @@
+/* Configuración General */
+body {
+    background: radial-gradient(circle at center, #ece4de 0%, #d8cfc7 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    color: #333;
+}
+
+.consulta-container {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    max-width: 900px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* Encabezado */
+.resultado-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #4a5d45;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.status-badge {
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.en-proceso {
+    background-color: #f39c12;
+    color: white;
+}
+
+/* Grid de Información */
+.grid-resultado {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.info-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #4a5d45;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.info-card h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #4a5d45;
+}
+
+.data-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.label { font-weight: 600; color: #666; }
+.value { color: #222; }
+
+/* Timeline de Pasos */
+.timeline-container { margin-top: 40px; }
+
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    position: relative;
+}
+
+.step {
+    font-size: 0.8rem;
+    text-align: center;
+    width: 25%;
+    color: #999;
+    position: relative;
+}
+
+.step.completed { color: #4a5d45; font-weight: bold; }
+.step.active { color: #f39c12; font-weight: bold; }
+
+/* Botones */
+.actions {
+    margin-top: 40px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn-primary {
+    background: #4a5d45;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover { background: #3e4d39; }
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid #4a5d45;
+    color: #4a5d45;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}

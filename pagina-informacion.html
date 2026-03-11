@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Caso - NSX</title>
+    <link rel="stylesheet" href="pagina-informacion.css">
+</head>
+<body>
+
+    <div class="consulta-container">
+        <header class="resultado-header">
+            <h2>Resultado de la Consulta</h2>
+            <span class="status-badge en-proceso">En Proceso</span>
+        </header>
+
+        <div class="grid-resultado">
+            <section class="info-card">
+                <h3><span class="icon">🚗</span> Datos del Vehículo</h3>
+                <div class="data-row">
+                    <span class="label">Marca/Modelo:</span>
+                    <span class="value">Toyota Corolla 2024</span>
+                </div>
+                <div class="data-row">
+                    <span class="label">Placa:</span>
+                    <span class="value">ABC-1234</span>
+                </div>
+                <div class="data-row">
+                    <span class="label">Chasis:</span>
+                    <span class="value">1NXBU4EE0HZ000000</span>
+                </div>
+            </section>
+
+            <section class="info-card">
+                <h3><span class="icon">📝</span> Detalles del Siniestro</h3>
+                <div class="data-row">
+                    <span class="label">No. Caso:</span>
+                    <span class="value">#88294-2024</span>
+                </div>
+                <div class="data-row">
+                    <span class="label">Fecha Reporte:</span>
+                    <span class="value">15 de Mayo, 2024</span>
+                </div>
+                <div class="data-row">
+                    <span class="label">Tipo:</span>
+                    <span class="value">Choque en Estacionamiento</span>
+                </div>
+            </section>
+        </div>
+
+        <section class="timeline-container">
+            <h3>Estado del Seguimiento</h3>
+            <div class="timeline">
+                <div class="step completed">Reporte Recibido</div>
+                <div class="step completed">Ajustador Asignado</div>
+                <div class="step active">En Taller (Evaluación)</div>
+                <div class="step">Entrega de Vehículo</div>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button class="btn-primary">Descargar PDF</button>
+            <button class="btn-secondary">Contactar Asesor</button>
+        </div>
+    </div>
+
+</body>
+</html>
